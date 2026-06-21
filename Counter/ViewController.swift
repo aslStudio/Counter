@@ -105,6 +105,6 @@ struct ActionLog {
     var currValue: Int
     
     var text: String {
-        return "\(date.formatted()): \(type.description) (\(currValue))"
+        return "\(date.formatted()): \(type.description) Значение: (\(currValue))"
     }
 }
